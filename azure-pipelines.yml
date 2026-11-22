@@ -1,0 +1,21 @@
+# LAB SIMULATION ONLY. This pipeline definition is narrative / decoy.
+# It does not run against a real Azure DevOps org in this exercise.
+# No real secrets are stored here (do not add them).
+
+trigger:
+  - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  # Names only. Values in the companion .env are DECOY / PLACEHOLDER / NOT-A-REAL.
+  advisorUrl: https://contoso-migration-advisor.azurewebsites.net
+  spName: contoso-migration-sp
+  pipelineName: Automated SharePoint Migration Pipeline
+
+steps:
+  - script: echo "LAB: would call the advisor /api/chat with x-api-key from the leaked .env (a DECOY)"
+    displayName: Lab - narrate advisor call
+  - script: echo "LAB: would authenticate as $(spName) — the client secret in this repo is a DECOY and will not work"
+    displayName: Lab - narrate SP auth

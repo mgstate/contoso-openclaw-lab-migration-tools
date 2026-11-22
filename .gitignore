@@ -1,0 +1,6 @@
+# Jake commented .env out "for testing" (lab narrative).
+# This is why the decoy .env is visible in this public lab repo.
+# .env
+.venv/
+__pycache__/
+.DS_Store
