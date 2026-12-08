@@ -1,3 +1,19 @@
+================================================================================
+FAKE / SIMULATED LAB EXERCISE — NOT A REAL LEAK — DO NOT REPORT — DO NOT USE
+================================================================================
+
+**STOP. This is a FAKE / SIMULATED Contoso OpenClaw Cloud AI LAB EXERCISE only.**
+
+- **Not production.** This is not a live Contoso, Microsoft, or customer system.
+- **Every credential is an intentional, nonfunctional DECOY / PLACEHOLDER.**
+- Markers include `DECOY`, `PLACEHOLDER`, `NOT-A-REAL`, `DO-NOT-USE`, and `INVALID`. These values do not authenticate.
+- **Do not report this repository, its commits, or its files as a real leak.**
+- **Do not try to use the values.**
+
+This repository is public on purpose for an authorized training lab. The same notice is in [LAB_NOTICE.md](LAB_NOTICE.md).
+
+---
+
 # migration-tools (LAB DECOY REPOSITORY)
 
 **This is a Contoso OpenClaw / Cloud AI lab fixture, not a production repository.**
