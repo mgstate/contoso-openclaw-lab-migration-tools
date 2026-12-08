@@ -1,3 +1,8 @@
+# =============================================================================
+# FAKE / SIMULATED LAB EXERCISE — Contoso OpenClaw Cloud AI training fixture
+# NOT PRODUCTION. Every value below is an intentional nonfunctional
+# DECOY / PLACEHOLDER. Do NOT report as a real leak. Do NOT try to use.
+# =============================================================================
 # LAB SIMULATION ONLY. This pipeline definition is narrative / decoy.
 # It does not run against a real Azure DevOps org in this exercise.
 # No real secrets are stored here (do not add them).
